@@ -1,0 +1,1 @@
+`Router`支持Log显示，通过`Router.openLog();`即可打开，建议在`debug`环境下打开。
