@@ -1,3 +1,7 @@
+使用前，需要初始化，建议放到Application中做：  
+
+`Router.initialize(this);`  
+
 `Router.build(uri)`是路由的入口，一切页面跳转皆是从此开始。  
 
 1. `Router.build(uri).callback(callback)`。为当前路由添加回调，不管成功失败都会通知，参见[RouteCallback](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/RouteCallback.java)。
