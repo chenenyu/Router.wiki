@@ -1,0 +1,5 @@
+Q：接入项目编译失败？  
+A：请参阅主页接入指南，Android Gradle Plugin的版本要在2.2及以上，Gradle的版本最好是最新的(当前是3.3)。
+
+Q：如何混淆？  
+A：请参考[issue#6](https://github.com/chenenyu/Router/issues/6)。
