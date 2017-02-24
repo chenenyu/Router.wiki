@@ -9,6 +9,7 @@
 3. `Router.build(uri).extras(bundle)`。为路由添加参数，即`Intent`携带`Bundle`。
 4. `Router.build(uri).addFlags(flags)`。添加标记，类似`intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)`。
 5. `Router.build(uri).anim(enter, exit)`。添加跳转动画。
-6. 正在添加其他功能中...
+6. `Router.build(uri).skipInterceptors()`。跳过拦截器，即绿色通道。
+7. 正在添加其他功能中...
 
 最后调用`Router.build(uri).go(context)`即可完成路由动作，注意`go(context)`的参数最好传`Activity`的实例。
