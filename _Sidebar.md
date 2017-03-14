@@ -13,7 +13,7 @@
 
 **其他**
 * [获取Intent](https://github.com/chenenyu/Router/wiki/%E8%8E%B7%E5%8F%96Intent)
-* [显示Log](https://github.com/chenenyu/Router/wiki/%E6%98%BE%E7%A4%BALog)
+* [debug模式](https://github.com/chenenyu/Router/wiki/debug%E6%A8%A1%E5%BC%8F)
 
 [**Q&A**](https://github.com/chenenyu/Router/wiki/Q&A)
 
