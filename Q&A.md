@@ -10,4 +10,4 @@ A：
 ```  
 
 Q：是否支持Instant Run？  
-A：即将支持。
+A：Router未对Instant Run做任何处理（Instant Run本身也有bug，尝试多次未果）。在实际开发中，修改注解的频率较低，对Instant Run的影响很小。当修改了注解后，`rebuild`或`run`即可。
