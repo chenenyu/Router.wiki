@@ -2,6 +2,8 @@
 
 `Router.initialize(this);`  
 
+所有可用API参考[`IRouter`](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/IRouter.java).
+
 `Router.build(uri)`是路由的入口，一切页面跳转皆是从此开始。  
 
 1. `Router.build(uri).callback(callback)`。为当前路由添加回调，不管成功失败都会通知，参见[RouteCallback](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/RouteCallback.java)。
@@ -10,6 +12,6 @@
 4. `Router.build(uri).addFlags(flags)`。添加标记，类似`intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)`。
 5. `Router.build(uri).anim(enter, exit)`。添加跳转动画。
 6. `Router.build(uri).skipInterceptors()`。跳过拦截器，即绿色通道。
-7. 正在添加其他功能中...
+7. ...
 
 最后调用`Router.build(uri).go(context)`即可完成路由动作，注意`go(context)`的参数最好传`Activity`的实例。
