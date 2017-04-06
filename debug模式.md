@@ -1,1 +1,1 @@
-`Router`在debug模式下支持Log显示，通过`Router.setDebuggable(true);`即可打开。
+`Router`在debug模式下支持Log显示，通过`Router.setDebuggable(true)`即可打开，或者`Router.initialize(context, true)`。
