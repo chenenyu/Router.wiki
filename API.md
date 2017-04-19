@@ -7,11 +7,11 @@
 `Router.build(uri)`是路由的入口，一切页面跳转皆是从此开始。  
 
 1. `Router.build(uri).callback(callback)`。为当前路由添加回调，不管成功失败都会通知，参见[RouteCallback](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/RouteCallback.java)。
-2. `Router.build(uri).requestCode(int)`。添加了requestCode即表示要调用`startActivityForResult`，前提是requestCode >= 0。
-3. `Router.build(uri).extras(bundle)`。为路由添加参数，即`Intent`携带`Bundle`。
+2. `Router.build(uri).requestCode(int)`。添加了requestCode即表示要调用`startActivityForResult`，requestCode >= 0。
+3. `Router.build(uri).with(...)`。为路由添加参数，即`Intent`携带`Bundle`。
 4. `Router.build(uri).addFlags(flags)`。添加标记，类似`intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)`。
 5. `Router.build(uri).anim(enter, exit)`。添加跳转动画。
 6. `Router.build(uri).skipInterceptors()`。跳过拦截器，即绿色通道。
 7. ...
 
-最后调用`Router.build(uri).go(context)`即可完成路由动作，注意`go(context)`的参数最好传`Activity`的实例。
+最后调用`Router.build(uri).go(context/fragment)`即可完成路由动作。注意，如果是在Activity中调用，最好传入当前的Activity，如果是在Fragment中调用，就传入当前的fragment。
