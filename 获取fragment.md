@@ -1,0 +1,1 @@
+`Router`支持注解fragment，通过`Router.build(uri)...xxx().getFragment(context);`即可获取一个fragment实例，然后就可以添加到Activity中使用。
