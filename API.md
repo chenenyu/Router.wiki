@@ -1,6 +1,11 @@
 使用前，需要初始化，建议放到Application中做：  
 
-`Router.initialize(this);`  
+```java
+if(debug) {
+    Router.setDebuggable(true);
+}
+Router.initialize(this);
+```
 
 所有可用API参考[`IRouter`](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/IRouter.java).
 
@@ -13,6 +18,8 @@
 5. `Router.build(uri).anim(enter, exit)`。添加基础跳转动画。
 6. `Router.build(uri).skipInterceptors()`。跳过拦截器，即绿色通道。
 7. `Router.build(uri).activityOptions(options)`。添加转场动画。
-8. ...
+8. `Router.build(uri).getFragment(context)`。获取注解对应的fragment。
+9. `Router.build(uri).getIntent(context)`。获取注解对应的Intent。
+10. ...
 
 最后调用`Router.build(uri).go(context/fragment)`即可完成路由动作。注意，如果是在Activity中调用，最好传入当前的Activity，如果是在Fragment中调用，就传入当前的fragment。
