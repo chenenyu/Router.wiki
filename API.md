@@ -20,6 +20,7 @@ Router.initialize(this);
 7. `Router.build(uri).activityOptions(options)`。添加转场动画。
 8. `Router.build(uri).getFragment(context)`。获取注解对应的fragment。
 9. `Router.build(uri).getIntent(context)`。获取注解对应的Intent。
-10. ...
+10. `Router.injectParams(this)`。自动将Bundle中的数据注入到`@InjectParam`注解的成员变量。
+11. ...
 
 最后调用`Router.build(uri).go(context/fragment)`即可完成路由动作。注意，如果是在Activity中调用，最好传入当前的Activity，如果是在Fragment中调用，就传入当前的fragment。
