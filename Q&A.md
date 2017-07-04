@@ -7,6 +7,7 @@ A：
 # Router
 -keep class com.chenenyu.router.** {*;}
 -keep class * implements com.chenenyu.router.RouteInterceptor {*;}
+-keep class * implements com.chenenyu.router.ParamInjector {*;}
 ```  
 
 Q：是否支持Instant Run？  
