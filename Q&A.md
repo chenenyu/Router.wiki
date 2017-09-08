@@ -12,5 +12,8 @@ A：
 Q：是否支持Instant Run？  
 A：Router未对Instant Run做任何处理（Instant Run本身也有bug）。在实际开发中，修改注解的频率较低，对Instant Run的影响很小。当修改了注解后，`rebuild`即可。
 
+Q：依赖的是aar，而不是project，怎么初始化？  
+A：可以通过`AptHub.registerModules(String... modules)`来初始化aar的路由信息。
+
 Q：调用后无法完成跳转。  
 A：请加入qq群，截图咨询。
