@@ -16,7 +16,9 @@ Router.initialize(this);
 3. `Router.build(uri).with(...)`。为路由添加参数，即`Intent`携带`Bundle`。
 4. `Router.build(uri).addFlags(flags)`。添加标记，类似`intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)`。
 5. `Router.build(uri).anim(enter, exit)`。添加基础跳转动画。
-6. `Router.build(uri).skipInterceptors()`。跳过拦截器，即绿色通道。
+6. `Router.build(uri).skipInterceptors()`。跳过所有拦截器，即绿色通道。
+6. `Router.build(uri).skipInterceptors(String...)`。临时添加拦截器。
+6. `Router.build(uri).skipInterceptors(String...)`。临时跳过拦截器。
 7. `Router.build(uri).activityOptions(options)`。添加转场动画。
 8. `Router.build(uri).getFragment(context)`。获取注解对应的fragment。
 9. `Router.build(uri).getIntent(context)`。获取注解对应的Intent。
