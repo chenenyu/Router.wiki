@@ -1,10 +1,10 @@
 使用前，需要初始化，建议放到Application中做：  
 
 ```java
-if(debug) {
-    Router.setDebuggable(true);
-}
-Router.initialize(this);
+Router.initialize(new Configuration.Builder()
+         .setDebuggable(BuildConfig.DEBUG)
+         .registerModules("module1", "module2", "app")
+         .build());
 ```
 
 所有可用API参考[`IRouter`](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/IRouter.java).
