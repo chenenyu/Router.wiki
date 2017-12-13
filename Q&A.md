@@ -1,19 +1,13 @@
-Q：接入项目编译失败？  
-A：请参阅主页接入指南，Android Gradle Plugin的版本要在2.2.0及以上，Gradle的版本最好是最新的(3.3以上)。
 
-Q：如何混淆？  
-A：
+1. 混淆 
 ```
 # Router
 -keep class com.chenenyu.router.** {*;}
 -keep class * implements com.chenenyu.router.ParamInjector {*;}
 ```  
 
-Q：是否支持Instant Run？  
-A：Router未对Instant Run做任何处理（Instant Run本身也有bug）。在实际开发中，修改注解的频率较低，对Instant Run的影响很小。当修改了注解后，`rebuild`即可。
+2. Router未对Instant Run做任何处理。在实际开发中，修改注解的频率较低，对Instant Run的影响很小。当修改了注解后，`rebuild`即可。
 
-Q：项目配置了自定义的flavor，跳转不了。
-A：在自定义的flavor里也需要配置`annotationProcessorOptions`。
+3. 当项目包含多个module时，每个需要使用Router的module都需要配置依赖(特别是annotationProcessor)，包括主app module。
 
-Q：调用后无法完成跳转。  
-A：请加入qq群，截图咨询。
+4. 其他问题，请加入qq群，截图咨询。
