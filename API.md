@@ -47,12 +47,12 @@ Router相关的API如下：
 
 | method                                   | info                              |
 | ---------------------------------------- | --------------------------------- |
-| handleRouteTable(RouteTable routeTable)  | 手动分配路由                            |
-| handleInterceptorTable(InterceptorTable interceptorTable) | 手动分配拦截器的名字映射                      |
-| handleTargetInterceptors(TargetInterceptors targetInterceptors) | 手动分配目标页面和拦截器之间的映射关系               |
-| injectParams(Object obj)                 | 自动注入参数。obj必须是activity或者fragment对象 |
-| addGlobalInterceptor(RouteInterceptor routeInterceptor) | 添加全局拦截器                           |
-| registerMatcher(AbsMatcher matcher)      | 注册自定义匹配器。属于进阶用法，参考wiki。           |
+| `handleRouteTable(RouteTable routeTable)` | 手动分配路由                            |
+| `handleInterceptorTable(InterceptorTable interceptorTable)` | 手动分配拦截器的名字映射                      |
+| `handleTargetInterceptors(TargetInterceptors targetInterceptors)` | 手动分配目标页面和拦截器之间的映射关系               |
+| `injectParams(Object obj)`               | 自动注入参数。obj必须是activity或者fragment对象 |
+| `addGlobalInterceptor(RouteInterceptor routeInterceptor)` | 添加全局拦截器                           |
+| `registerMatcher(AbsMatcher matcher)`    | 注册自定义匹配器。属于进阶用法，参考wiki。           |
 | ...                                      | ...                               |
 
 
