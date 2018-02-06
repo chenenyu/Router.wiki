@@ -9,7 +9,7 @@ Router.initialize(new Configuration.Builder()
 
 路由相关的API可以参考[`IRouter`](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/IRouter.java).
 
-`Router.build(uri)`是路由的入口，一切页面跳转皆是从此开始:  
+`Router.build(uri)`是路由的入口，一切跳转皆是从此开始:  
 
 | method                                   | info                                     | return                                   |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
