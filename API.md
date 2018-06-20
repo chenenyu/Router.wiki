@@ -37,8 +37,6 @@ Router.initialize(new Configuration.Builder()
 | `go(android.support.v4.app.Fragment fragment)` | 跳转。传入的参数是fragment对象，方便在fragment中接收startActivityForResult的回调 | void                                     |
 | `go(android.app.Fragment fragment, RouteCallback callback)` | 设置路由回调并跳转。传入的参数是fragment对象，方便在fragment中接收startActivityForResult的回调 | void                                     |
 | `go(android.app.Fragment fragment)`      | 跳转。传入的参数是fragment对象，方便在fragment中接收startActivityForResult的回调 | void                                     |
-| `go(Context context, MethodCallable callable)` | 路由到method                                | boolean                                  |
-| `go(Context context, Class<? extends MethodCallable> clz)` | 路由到method。**注：通过这种方式只能调用静态方法**           | boolean                                  |
 | ...                                      | ...                                      | ...                                      |
 
 最后调用`Router.build(uri).go(context/fragment)`即可完成路由动作。注意，如果是在Activity中调用，最好传入当前的Activity，如果是在Fragment中调用，就传入当前的fragment。
@@ -48,12 +46,9 @@ Router相关的API如下：
 | method                                   | info                              |
 | ---------------------------------------- | --------------------------------- |
 | `handleRouteTable(RouteTable routeTable)` | 手动分配路由                            |
-| `handleInterceptorTable(InterceptorTable interceptorTable)` | 手动分配拦截器的名字映射                      |
-| `handleTargetInterceptors(TargetInterceptors targetInterceptors)` | 手动分配目标页面和拦截器之间的映射关系               |
 | `injectParams(Object obj)`               | 自动注入参数。obj必须是activity或者fragment对象 |
 | `addGlobalInterceptor(RouteInterceptor routeInterceptor)` | 添加全局拦截器                           |
 | `registerMatcher(AbsMatcher matcher)`    | 注册自定义匹配器。属于进阶用法，参考wiki。           |
 | ...                                      | ...                               |
-
 
 
