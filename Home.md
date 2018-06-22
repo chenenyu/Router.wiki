@@ -1,6 +1,6 @@
 Welcome to the Router wiki!
 
-集成请参考主页README。
+欢迎Star！集成请参考主页README。
 
 也许是最灵活的组件化路由框架，如果不是，请告诉我~ :stuck_out_tongue_winking_eye:
 
