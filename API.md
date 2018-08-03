@@ -1,12 +1,3 @@
-使用前，需要初始化，建议放到Application中做：  
-
-```java
-Router.initialize(new Configuration.Builder()
-         .setDebuggable(BuildConfig.DEBUG)
-         .registerModules("module1", "module2", "app")
-         .build());
-```
-
 路由相关的API可以参考[`IRouter`](https://github.com/chenenyu/Router/blob/master/router/src/main/java/com/chenenyu/router/IRouter.java).
 
 `Router.build(uri)`是路由的入口，一切跳转皆是从此开始:  
