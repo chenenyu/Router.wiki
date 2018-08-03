@@ -1,8 +1,6 @@
 [**Home**](https://github.com/chenenyu/Router/wiki)
 
-**前言**  
-* [路由框架的意义](https://github.com/chenenyu/Router/wiki/%E8%B7%AF%E7%94%B1%E6%A1%86%E6%9E%B6%E7%9A%84%E6%84%8F%E4%B9%89)
-* [特性](https://github.com/chenenyu/Router/wiki/%E7%89%B9%E6%80%A7)
+[**特性**](https://github.com/chenenyu/Router/wiki/%E7%89%B9%E6%80%A7)
 
 [**API**](https://github.com/chenenyu/Router/wiki/API)
 
